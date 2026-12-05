@@ -183,3 +183,5 @@ hit@1 был 23/24 на всех прогонах. Остальные цифры
 2. Сохранять полные результаты и сравнивать прогоны с baseline
 3. System-промпт, цифры «было / стало»
 4. Docker: запуск одной командой
+<img width="611" height="386" alt="image" src="https://github.com/user-attachments/assets/fd87c715-3a85-445a-a93c-9ed02d413e8a" />
+
