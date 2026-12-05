@@ -82,6 +82,12 @@ Every case gets a fresh `user_id` built from the run id, case id and attempt num
 
 ## Evals
 
+## History rollback on failure
+
+Groq regularly produces a malformed tool call (`400 tool_use_failed`). If you just catch the error and return "server error" to the user, the history is left holding a tool-call request with no matching tool response. This user's next request then fails on the corrupted history.
+
+So the length of the history is recorded before the work starts. Inside `except`, everything appended past that mark is deleted. It's a transaction rollback: `snapshot` is the savepoint, and `del history[snapshot:]` is the rollback itself. `try/except` saves the current request; the rollback saves every future request from that user.
+
 ### Dataset
 
 | Cases | Count | What they check |
