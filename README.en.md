@@ -173,3 +173,5 @@ This is a learning project, not production code. Known gaps:
 2. Save full results and diff runs against the baseline
 3. System prompt, with before/after numbers
 4. Docker: one command to run
+
+<img width="611" height="386" alt="image" src="https://github.com/user-attachments/assets/684d5b1b-2f02-4ca0-864e-8a322cfc4fe4" />
